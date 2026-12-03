@@ -31,6 +31,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://event-invitation-website-mu.vercel.app"),
   title: "Wedding Invitation — Muhammad Mustafa & Salma Ihsan",
   description:
     "With the blessings of Allah Almighty, you are cordially invited to the wedding celebrations of Muhammad Mustafa & Salma Ihsan. Barat on 12 December 2026 & Walima on 13 December 2026.",
@@ -46,8 +47,26 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Wedding Invitation — Muhammad Mustafa & Salma Ihsan",
     description:
-      "Join us for the Barat (12 December 2026) and Walima (13 December 2026) wedding celebrations.",
+      "Barat: 12 Dec 2026 | Walima: 13 Dec 2026 · Malik Guesthouse Urbashi, Karak. Tap to open your wedding invitation.",
+    url: "https://event-invitation-website-mu.vercel.app",
+    siteName: "Muhammad Mustafa & Salma Ihsan Wedding",
     type: "website",
+    images: [
+      {
+        url: "/og-wedding-card.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "Wedding Invitation — Muhammad Mustafa & Salma Ihsan",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wedding Invitation — Muhammad Mustafa & Salma Ihsan",
+    description:
+      "Barat: 12 Dec 2026 | Walima: 13 Dec 2026 · Malik Guesthouse Urbashi, Karak. Tap to open your wedding invitation.",
+    images: ["/og-wedding-card.jpg"],
   },
   robots: {
     index: false,
