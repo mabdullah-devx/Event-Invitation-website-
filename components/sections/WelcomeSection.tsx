@@ -136,7 +136,7 @@ export default function WelcomeSection() {
           style={{ fontStyle: 'italic', letterSpacing: '0.02em' }}
         >
           Join us for two days of prayers, joy, hospitality, and unforgettable wedding memories
-          celebrating Muhammad Mustafa &amp; Salma Ihsan.
+          celebrating Muhammad Mustafa &amp; Rifat Nawaz.
         </p>
 
         {/* Side decorative element */}

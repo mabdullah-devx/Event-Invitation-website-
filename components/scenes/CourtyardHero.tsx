@@ -53,7 +53,7 @@ export default function CourtyardHero({ started }: CourtyardHeroProps) {
           <span className="font-light italic text-gold text-3xl sm:text-5xl md:text-6xl block my-2">
             &amp;
           </span>
-          <span className="font-light italic text-gold">Salma Ihsan</span>
+          <span className="font-light italic text-gold">Rifat Nawaz</span>
         </h1>
 
         {/* Divider Flourish */}

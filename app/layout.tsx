@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   keywords: [
     "wedding invitation",
     "Muhammad Mustafa",
-    "Salma Ihsan",
+    "Rifat Nawaz",
     "Barat",
     "Walima",
     "Malik Guesthouse Urbashi",

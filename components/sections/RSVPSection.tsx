@@ -106,14 +106,14 @@ PRODID:-//Muhammad Mustafa Wedding Invitation//EN
 BEGIN:VEVENT
 DTSTART:20261212T120000
 DTEND:20261212T160000
-SUMMARY:Barat Ceremony — Muhammad Mustafa & Salma Ihsan
+SUMMARY:Barat Ceremony — Muhammad Mustafa & Rifat Nawaz
 DESCRIPTION:With the blessings of Allah Almighty\\, join us for the Barat Ceremony. Lunch at 1:00 PM.
 LOCATION:Blessings Marquee\\, Thanda Pani\\, Lehtarar Road\\, Islamabad
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261213T130000
 DTEND:20261213T170000
-SUMMARY:Walima Ceremony — Muhammad Mustafa & Salma Ihsan
+SUMMARY:Walima Ceremony — Muhammad Mustafa & Rifat Nawaz
 DESCRIPTION:Join our family (Muhammad Mustafa\\, Shad Amir\\, Rifat Nawaz\\, Late M. Anwar) for the Walima Ceremony. Contacts: Malik Hanif Ullah (03319799606)\\, Malik Kalim Ullah (03329393973).
 LOCATION:Malik Guesthouse Urbashi\\, Gurguri\\, Tehsil BD Shah\\, Karak
 END:VEVENT

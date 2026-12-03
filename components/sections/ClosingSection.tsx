@@ -110,7 +110,7 @@ export default function ClosingSection() {
             transition={{ duration: 1, delay: 0.3 }}
             className="font-cormorant text-2xl md:text-3xl text-warm-beige/90 italic leading-relaxed mb-6 max-w-xl mx-auto"
           >
-            We look forward to celebrating the wedding of Muhammad Mustafa &amp; Salma Ihsan with you.
+            We look forward to celebrating the wedding of Muhammad Mustafa &amp; Rifat Nawaz with you.
           </motion.p>
 
           <motion.p

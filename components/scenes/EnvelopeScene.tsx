@@ -97,7 +97,7 @@ export default function EnvelopeScene({ onLetterReady }: EnvelopeSceneProps) {
                     textShadow: '1px 1px 2px rgba(0,0,0,0.5)',
                   }}
                 >
-                  M&amp;S
+                  M&amp;R
                 </span>
               </div>
             </motion.div>

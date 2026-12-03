@@ -68,7 +68,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
             className="font-playfair"
             style={{ fontSize: 20, letterSpacing: '0.06em', color: '#D4AF37' }}
           >
-            M&amp;S
+            M&amp;R
           </span>
         </motion.div>
 

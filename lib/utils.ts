@@ -17,7 +17,7 @@ export const WALIMA_DATE = new Date('2026-12-13T13:00:00+05:00')
 
 export const WEDDING_DETAILS = {
   groom: 'Muhammad Mustafa',
-  bride: 'Salma Ihsan',
+  bride: 'Rifat Nawaz',
   family: ['Muhammad Mustafa', 'Shad Amir', 'Rifat Nawaz', 'Late M. Anwar'],
   contacts: [
     { name: 'Malik Hanif Ullah', phone: '03319799606', display: '0331-9799606', e164: '+923319799606' },

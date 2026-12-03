@@ -151,7 +151,7 @@ export default function InvitationLetter({ visible, onOpenInvitation }: Invitati
                   className="font-playfair text-2xl md:text-3xl tracking-wide font-semibold"
                   style={{ color: '#2A1E00' }}
                 >
-                  Muhammad Mustafa &amp; Salma Ihsan
+                  Muhammad Mustafa &amp; Rifat Nawaz
                 </motion.h2>
 
                 {/* Divider */}

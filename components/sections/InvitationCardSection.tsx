@@ -86,7 +86,7 @@ export default function InvitationCardSection() {
             >
               <Image
                 src="/invitation-card.jpg"
-                alt="Official Wedding Invitation Card of Salma Ihsan and Muhammad Mustafa"
+                alt="Official Wedding Invitation Card of Rifat Nawaz and Muhammad Mustafa"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.02]"
                 sizes="(max-width: 640px) 92vw, 430px"
@@ -154,7 +154,7 @@ export default function InvitationCardSection() {
               <div className="relative w-full aspect-[430/625] max-h-[85vh] rounded-xl overflow-hidden border border-gold/40 shadow-2xl">
                 <Image
                   src="/invitation-card.jpg"
-                  alt="Official Wedding Invitation Card of Salma Ihsan and Muhammad Mustafa"
+                  alt="Official Wedding Invitation Card of Rifat Nawaz and Muhammad Mustafa"
                   fill
                   className="object-contain bg-[#12100C]"
                   sizes="(max-width: 768px) 95vw, 520px"
