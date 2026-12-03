@@ -1,15 +1,36 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { MapPin, Navigation, Car, Calendar, Clock, Users } from 'lucide-react'
+import { MapPin, Navigation, Car, Calendar, Clock, Users, Phone } from 'lucide-react'
+import { WEDDING_DETAILS } from '@/lib/utils'
 
 export default function VenueSection() {
-  const directionsUrl = 'https://www.google.com/maps/search/Qasr+Al+Hamra+Restaurant'
-
   const details = [
-    { icon: Calendar, label: 'Date', value: 'Saturday, 18 July 2026' },
-    { icon: Clock, label: 'Time', value: '7:00 PM Onwards' },
-    { icon: Users, label: 'Hosted By', value: 'Abida & Naveeda' },
+    {
+      icon: Calendar,
+      label: 'Barat Ceremony',
+      value: `${WEDDING_DETAILS.barat.dateLabel} · ${WEDDING_DETAILS.barat.timeLabel}`,
+    },
+    {
+      icon: Clock,
+      label: 'Walima Ceremony',
+      value: `${WEDDING_DETAILS.walima.dateLabel} · ${WEDDING_DETAILS.walima.timeLabel}`,
+    },
+    {
+      icon: MapPin,
+      label: 'Barat Venue',
+      value: WEDDING_DETAILS.barat.venue,
+    },
+    {
+      icon: Users,
+      label: 'Family & Hosts',
+      value: WEDDING_DETAILS.family.join(' · '),
+    },
+    {
+      icon: Phone,
+      label: 'Contacts',
+      value: WEDDING_DETAILS.contacts.map((c) => `${c.name} (${c.display})`).join(' · '),
+    },
   ]
 
   return (
@@ -18,7 +39,7 @@ export default function VenueSection() {
       style={{
         position: 'relative',
         overflow: 'hidden',
-        background: 'linear-gradient(180deg, #0B0B0B 0%, #0D0A06 100%)',
+        background: 'linear-gradient(180deg, #0E0B07 0%, #0D0A06 100%)',
         padding: '110px 24px',
       }}
     >
@@ -45,12 +66,12 @@ export default function VenueSection() {
           transition={{ duration: 0.9 }}
           style={{ textAlign: 'center', marginBottom: '64px' }}
         >
-          <div className="ornament" style={{ marginBottom: '24px' }}>The Venue</div>
-          <h2 className="font-playfair text-cream-white" style={{ fontSize: 'clamp(2.25rem, 5vw, 3.25rem)', marginBottom: '14px' }}>
-            Qasr Al Hamra Restaurant
+          <div className="ornament" style={{ marginBottom: '24px' }}>The Venues</div>
+          <h2 className="font-playfair text-cream-white" style={{ fontSize: 'clamp(2rem, 4.5vw, 3.15rem)', marginBottom: '14px' }}>
+            Malik Guesthouse Urbashi
           </h2>
-          <p className="font-cormorant italic text-warm-beige/70" style={{ fontSize: '20px' }}>
-            An exquisite setting for an unforgettable night
+          <p className="font-cormorant italic text-warm-beige/75" style={{ fontSize: '20px' }}>
+            Gurguri, Tehsil BD Shah, Karak &nbsp;·&nbsp; Barat at Blessings Marquee, Islamabad
           </p>
         </motion.div>
 
@@ -70,14 +91,14 @@ export default function VenueSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.9 }}
-            style={{ position: 'relative', minHeight: 440 }}
+            style={{ position: 'relative', minHeight: 460 }}
           >
             <div
               style={{
                 position: 'relative',
                 width: '100%',
                 height: '100%',
-                minHeight: 440,
+                minHeight: 460,
                 borderRadius: 20,
                 padding: 1,
                 background: 'linear-gradient(135deg, rgba(212,175,55,0.55), rgba(212,175,55,0.08) 45%, rgba(212,175,55,0.3))',
@@ -89,28 +110,28 @@ export default function VenueSection() {
                   position: 'relative',
                   width: '100%',
                   height: '100%',
-                  minHeight: 438,
+                  minHeight: 458,
                   overflow: 'hidden',
                   borderRadius: 19,
                   background: '#0B0B0B',
                 }}
               >
                 <iframe
-                  title="Qasr Al Hamra Restaurant location"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.5!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zUWFzciBBbCBIYW1yYSBSZXN0YXVyYW50!5e0!3m2!1sen!2ssa!4v1600000000000!5m2!1sen!2ssa"
+                  title="Malik Guesthouse Urbashi, Gurguri, Tehsil BD Shah, Karak location"
+                  src="https://maps.google.com/maps?q=Gurguri,Banda%20Daud%20Shah,Karak,Pakistan&t=&z=12&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="100%"
                   style={{
                     border: 0,
-                    minHeight: 438,
-                    filter: 'grayscale(0.85) brightness(0.65) contrast(1.15)',
+                    minHeight: 458,
+                    filter: 'grayscale(0.82) brightness(0.68) contrast(1.15)',
                   }}
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
 
-                {/* Soft gold vignette — additive glow, not multiply, so it can't muddy the map */}
+                {/* Soft gold vignette */}
                 <div
                   style={{
                     position: 'absolute',
@@ -121,7 +142,7 @@ export default function VenueSection() {
                 />
 
                 {/* Pulsing pin */}
-                <div style={{ position: 'absolute', top: '46%', left: '48%', transform: 'translate(-50%,-50%)', pointerEvents: 'none' }}>
+                <div style={{ position: 'absolute', top: '48%', left: '50%', transform: 'translate(-50%,-50%)', pointerEvents: 'none' }}>
                   <motion.div
                     animate={{ scale: [1, 2.2], opacity: [0.5, 0] }}
                     transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' }}
@@ -156,14 +177,14 @@ export default function VenueSection() {
                     gap: 8,
                     padding: '8px 14px',
                     borderRadius: 8,
-                    background: 'rgba(11,11,11,0.8)',
+                    background: 'rgba(11,11,11,0.84)',
                     backdropFilter: 'blur(8px)',
                     border: '1px solid rgba(212,175,55,0.3)',
                   }}
                 >
                   <span style={{ width: 6, height: 6, borderRadius: '999px', background: '#D4AF37' }} />
-                  <span className="font-poppins" style={{ fontSize: 10, letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(233,223,199,0.8)' }}>
-                    Jahanian, Pakistan
+                  <span className="font-poppins" style={{ fontSize: 10, letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(233,223,199,0.85)' }}>
+                    Gurguri, Tehsil BD Shah, Karak
                   </span>
                 </div>
               </div>
@@ -176,17 +197,17 @@ export default function VenueSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.9, delay: 0.1 }}
-            style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}
+            style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}
           >
-            {/* Venue card — solid opaque surface, thin gold border, no wash */}
+            {/* Venue card */}
             <div
               style={{
                 flex: 1,
                 borderRadius: 20,
-                padding: '32px',
+                padding: '30px',
                 display: 'flex',
                 flexDirection: 'column',
-                gap: '28px',
+                gap: '22px',
                 background: '#141210',
                 border: '1px solid rgba(212,175,55,0.28)',
                 boxShadow: 'inset 0 1px 0 rgba(212,175,55,0.12), 0 20px 50px rgba(0,0,0,0.4)',
@@ -210,53 +231,54 @@ export default function VenueSection() {
                   <MapPin size={20} color="#D4AF37" />
                 </div>
                 <div>
-                  <h3 className="font-playfair text-cream-white" style={{ fontSize: 24, marginBottom: 4 }}>
-                    Qasr Al Hamra Restaurant
+                  <h3 className="font-playfair text-cream-white" style={{ fontSize: 22, marginBottom: 4 }}>
+                    Malik Guesthouse Urbashi
                   </h3>
-                  <p className="font-cormorant italic text-warm-beige/70" style={{ fontSize: 18 }}>
-                    A premier dining destination
+                  <p className="font-cormorant italic text-warm-beige/70" style={{ fontSize: 17 }}>
+                    Gurguri, Tehsil BD Shah, Karak
                   </p>
                 </div>
               </div>
 
               <div style={{ height: 1, width: '100%', background: 'linear-gradient(90deg, rgba(212,175,55,0.35), transparent)' }} />
 
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 {details.map(({ icon: Icon, label, value }) => (
-                  <div key={label} style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+                  <div key={label} style={{ display: 'flex', alignItems: 'flex-start', gap: 14 }}>
                     <div
                       style={{
-                        width: 36,
-                        height: 36,
-                        minWidth: 36,
+                        width: 34,
+                        height: 34,
+                        minWidth: 34,
                         borderRadius: '999px',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
                         background: 'rgba(212,175,55,0.08)',
                         border: '1px solid rgba(212,175,55,0.25)',
+                        marginTop: 2,
                       }}
                     >
-                      <Icon size={15} color="#D4AF37" />
+                      <Icon size={14} color="#D4AF37" />
                     </div>
                     <div>
-                      <p className="font-poppins" style={{ fontSize: 10, letterSpacing: '0.25em', textTransform: 'uppercase', color: 'rgba(233,223,199,0.4)', marginBottom: 2 }}>
+                      <p className="font-poppins" style={{ fontSize: 10, letterSpacing: '0.22em', textTransform: 'uppercase', color: 'rgba(233,223,199,0.45)', marginBottom: 2 }}>
                         {label}
                       </p>
-                      <p className="font-cormorant text-cream-white" style={{ fontSize: 18 }}>{value}</p>
+                      <p className="font-cormorant text-cream-white leading-snug" style={{ fontSize: 17 }}>{value}</p>
                     </div>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Parking note */}
+            {/* Guest arrival note */}
             <div
               style={{
                 display: 'flex',
                 alignItems: 'flex-start',
                 gap: 16,
-                padding: '20px',
+                padding: '18px 20px',
                 borderRadius: 14,
                 background: '#141210',
                 border: '1px solid rgba(212,175,55,0.15)',
@@ -266,43 +288,74 @@ export default function VenueSection() {
               <Car size={18} color="#D4AF37" style={{ flexShrink: 0, marginTop: 2 }} />
               <div>
                 <p className="font-poppins" style={{ fontSize: 10, letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(233,223,199,0.5)', marginBottom: 4 }}>
-                  Parking
+                  Hospitality &amp; Parking
                 </p>
                 <p className="font-cormorant italic text-warm-beige/80" style={{ fontSize: 16, lineHeight: 1.5 }}>
-                  Ample parking is available at the venue. Valet service may be available — please inquire upon arrival.
+                  Guest parking is available at both Malik Guesthouse Urbashi (Karak) and Blessings Marquee (Islamabad). For route guidance, feel free to call Malik Hanif Ullah or Malik Kalim Ullah.
                 </p>
               </div>
             </div>
 
-            {/* Directions button */}
-            <motion.a
-              href={directionsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ scale: 1.015, y: -1 }}
-              whileTap={{ scale: 0.98 }}
-              className="font-poppins"
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: 12,
-                padding: '18px 32px',
-                fontSize: 13,
-                letterSpacing: '0.2em',
-                textTransform: 'uppercase',
-                fontWeight: 600,
-                background: 'linear-gradient(135deg, #D4AF37 0%, #B8912C 100%)',
-                color: '#0B0B0B',
-                borderRadius: 10,
-                boxShadow: '0 8px 30px rgba(212,175,55,0.35)',
-                textDecoration: 'none',
-              }}
-              aria-label="Get directions to Qasr Al Hamra Restaurant"
-            >
-              <Navigation size={16} />
-              Get Directions
-            </motion.a>
+            {/* Directions buttons */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <motion.a
+                href={WEDDING_DETAILS.walima.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.015, y: -1 }}
+                whileTap={{ scale: 0.98 }}
+                className="font-poppins"
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 10,
+                  padding: '16px 20px',
+                  fontSize: 11,
+                  letterSpacing: '0.16em',
+                  textTransform: 'uppercase',
+                  fontWeight: 600,
+                  background: 'linear-gradient(135deg, #D4AF37 0%, #B8912C 100%)',
+                  color: '#0B0B0B',
+                  borderRadius: 10,
+                  boxShadow: '0 8px 30px rgba(212,175,55,0.3)',
+                  textDecoration: 'none',
+                }}
+                aria-label="Get directions to Malik Guesthouse Urbashi, Karak"
+              >
+                <Navigation size={15} />
+                Walima Venue Map
+              </motion.a>
+
+              <motion.a
+                href={WEDDING_DETAILS.barat.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.015, y: -1 }}
+                whileTap={{ scale: 0.98 }}
+                className="font-poppins"
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 10,
+                  padding: '16px 20px',
+                  fontSize: 11,
+                  letterSpacing: '0.16em',
+                  textTransform: 'uppercase',
+                  fontWeight: 600,
+                  background: 'rgba(212,175,55,0.08)',
+                  border: '1px solid rgba(212,175,55,0.45)',
+                  color: '#F0D060',
+                  borderRadius: 10,
+                  textDecoration: 'none',
+                }}
+                aria-label="Get directions to Blessings Marquee, Islamabad"
+              >
+                <Navigation size={15} />
+                Barat Marquee Map
+              </motion.a>
+            </div>
           </motion.div>
         </div>
       </div>

@@ -19,8 +19,8 @@ export default function CourtyardHero({ started }: CourtyardHeroProps) {
       <div
         className="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-1000 ease-out"
         style={{
-          backgroundImage: 'url("/gallery/sunset.png")',
-          filter: 'brightness(0.28) contrast(1.05) saturate(0.85)',
+          backgroundImage: 'url("/marquee/marquee-1.webp")',
+          filter: 'brightness(0.24) contrast(1.06) saturate(0.85)',
           transform: started ? 'scale(1.02)' : 'scale(1.08)',
         }}
       />
@@ -29,7 +29,7 @@ export default function CourtyardHero({ started }: CourtyardHeroProps) {
       <div
         className="absolute inset-0 z-0 pointer-events-none"
         style={{
-          background: 'radial-gradient(circle at center, transparent 30%, rgba(11, 11, 11, 0.8) 100%)',
+          background: 'radial-gradient(circle at center, transparent 30%, rgba(11, 11, 11, 0.85) 100%)',
         }}
       />
       <div
@@ -42,23 +42,29 @@ export default function CourtyardHero({ started }: CourtyardHeroProps) {
       {/* Hero Text Content (Simple & Clean) */}
       <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center justify-center">
         {/* Subtitle */}
-        <p className="font-cormorant italic text-gold tracking-[0.35em] text-sm md:text-base uppercase mb-6 opacity-80">
-          — A Gathering to Remember —
+        <p className="font-cormorant italic text-gold tracking-[0.35em] text-sm md:text-base uppercase mb-6 opacity-85">
+          — Wedding Invitation —
         </p>
 
         {/* Main Title */}
-        <h1 className="font-playfair text-5xl md:text-8xl text-cream-white tracking-wide leading-tight mb-6">
-          Family Dinner
+        <h1 className="font-playfair text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-cream-white tracking-wide leading-tight mb-6">
+          Muhammad Mustafa
           <br />
-          <span className="font-light italic text-gold">Gathering</span>
+          <span className="font-light italic text-gold text-3xl sm:text-5xl md:text-6xl block my-2">
+            &amp;
+          </span>
+          <span className="font-light italic text-gold">Salma Ihsan</span>
         </h1>
 
         {/* Divider Flourish */}
         <div className="w-24 h-px my-2" style={{ background: 'linear-gradient(90deg, transparent, #D4AF37, transparent)' }} />
 
         {/* Tagline */}
-        <p className="font-cormorant text-lg md:text-2xl text-warm-beige/85 tracking-wide max-w-2xl mt-4 font-light leading-relaxed">
-          Where Every Shared Meal Creates Lasting Memories
+        <p className="font-cormorant text-lg md:text-2xl text-warm-beige/90 tracking-wide max-w-2xl mt-4 font-light leading-relaxed">
+          Barat · 12th December 2026 &nbsp;|&nbsp; Walima · 13th December 2026
+        </p>
+        <p className="font-cormorant italic text-base md:text-lg text-warm-beige/65 tracking-wider mt-2">
+          Malik Guesthouse Urbashi, Gurguri, Tehsil BD Shah, Karak
         </p>
 
         {/* Elegant Scroll Hint */}

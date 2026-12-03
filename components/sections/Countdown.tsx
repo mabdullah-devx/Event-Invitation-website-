@@ -122,10 +122,10 @@ export default function CountdownSection() {
         >
           <div className="ornament mb-6">Counting Down</div>
           <h2 className="font-playfair text-4xl md:text-5xl text-cream-white mb-4">
-            The Moment Approaches
+            The Wedding Approaches
           </h2>
           <p className="font-cormorant text-xl text-warm-beige/70 italic">
-            18 July 2026 · 7:00 PM · Qasr Al Hamra Restaurant
+            Barat · 12 December 2026 (12:00 PM) &nbsp;|&nbsp; Walima · 13 December 2026
           </p>
         </motion.div>
 
@@ -138,7 +138,7 @@ export default function CountdownSection() {
         >
           {isOver ? (
             <div className="font-playfair text-3xl text-gold text-center py-8">
-              The celebration has begun! 🎉
+              The wedding celebrations have begun!
             </div>
           ) : (
             <div className="flex items-start justify-center gap-4 md:gap-8 flex-wrap">

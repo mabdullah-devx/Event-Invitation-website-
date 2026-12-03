@@ -103,10 +103,10 @@ export default function WelcomeSection() {
           ref={headlineRef}
           className="font-playfair text-4xl md:text-6xl lg:text-7xl text-cream-white leading-tight mb-8 opacity-0"
         >
-          Every gathering becomes{' '}
-          <em className="text-gold-gradient not-italic">special</em>
+          Every wedding becomes{' '}
+          <em className="text-gold-gradient not-italic">blessed</em>
           <br />
-          when shared with family.
+          when shared with loved ones.
         </h2>
 
         {/* Gold accent line */}
@@ -135,9 +135,8 @@ export default function WelcomeSection() {
           className="font-cormorant text-xl md:text-2xl text-warm-beige/80 leading-relaxed max-w-2xl opacity-0"
           style={{ fontStyle: 'italic', letterSpacing: '0.02em' }}
         >
-          Join us for a night filled with laughter, meaningful
-          conversations, delicious food, and unforgettable memories that will
-          warm our hearts for years to come.
+          Join us for two days of prayers, joy, hospitality, and unforgettable wedding memories
+          celebrating Muhammad Mustafa &amp; Salma Ihsan.
         </p>
 
         {/* Side decorative element */}
@@ -163,9 +162,9 @@ export default function WelcomeSection() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
-              { num: '18', label: 'July' },
-              { num: '7', label: 'PM Onwards' },
-              { num: '∞', label: 'Memories' },
+              { num: '12', label: 'Dec · Barat' },
+              { num: '13', label: 'Dec · Walima' },
+              { num: '∞', label: 'Blessings' },
             ].map(({ num, label }) => (
               <motion.div
                 key={label}

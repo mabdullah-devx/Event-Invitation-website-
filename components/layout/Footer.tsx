@@ -23,7 +23,7 @@ export default function Footer() {
 
         {/* Tagline */}
         <p className="font-cormorant text-warm-beige/50 italic text-base">
-          Made with <span className="text-red-400">❤️</span> by M Abdullah
+          Made with <span className="text-red-400">❤️</span> by Talha Editor
         </p>
       </div>
     </footer>

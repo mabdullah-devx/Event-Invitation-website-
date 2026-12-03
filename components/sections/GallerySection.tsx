@@ -2,42 +2,53 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { motion, AnimatePresence } from 'framer-motion'
+import { X } from 'lucide-react'
 
 const images = [
   {
-    src: '/gallery/dining-table.png',
-    alt: 'Elegantly set family dining table with gold tableware and fresh flowers',
+    src: '/marquee/marquee-1.webp',
+    alt: 'Blessings Marquee grand wedding hall with red carpet aisle and chandelier draping',
+    aspect: 'wide',
+  },
+  {
+    src: '/marquee/marquee-2.webp',
+    alt: 'Illuminated marquee reception hall with crystal floral pillars and golden seating',
+    aspect: 'wide',
+  },
+  {
+    src: '/marquee/marquee-4.webp',
+    alt: 'Mirror walkway and floral canopy setup inside Blessings Marquee',
+    aspect: 'wide',
+  },
+  {
+    src: '/marquee/marquee-5.webp',
+    alt: 'Grand floral arch entrance along the mirrored aisle at the marquee',
     aspect: 'tall',
   },
   {
-    src: '/gallery/courtyard.png',
-    alt: 'Luxury restaurant courtyard with golden lantern lighting',
+    src: '/marquee/marquee-6.webp',
+    alt: 'Royal wedding stage adorned with rose floral wall and golden mirror frames',
     aspect: 'wide',
   },
   {
-    src: '/gallery/food.png',
-    alt: 'Exquisite Arabic cuisine spread with premium presentation',
-    aspect: 'wide',
-  },
-  {
-    src: '/gallery/flowers.png',
-    alt: 'Elegant floral centerpiece with white roses and jasmine',
-    aspect: 'tall',
-  },
-  {
-    src: '/gallery/tea.png',
-    alt: 'Premium Arabic tea service with gold porcelain set',
-    aspect: 'wide',
-  },
-  {
-    src: '/gallery/sunset.png',
-    alt: 'Golden sunset over an elegant restaurant outdoor patio',
+    src: '/marquee/marquee-7.webp',
+    alt: 'Gold banquet dining chairs and floral table arrangement at the marquee',
     aspect: 'wide',
   },
 ]
 
-function GalleryItem({ src, alt, index }: { src: string; alt: string; index: number }) {
+function GalleryItem({
+  src,
+  alt,
+  index,
+  onSelect,
+}: {
+  src: string
+  alt: string
+  index: number
+  onSelect: () => void
+}) {
   const [hovered, setHovered] = useState(false)
 
   return (
@@ -47,9 +58,19 @@ function GalleryItem({ src, alt, index }: { src: string; alt: string; index: num
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.5, delay: index * 0.05 }}
       className="relative rounded-2xl overflow-hidden group cursor-pointer aspect-[4/3] w-full"
-      style={{ border: '1px solid rgba(212,175,55,0.12)' }}
+      style={{ border: '1px solid rgba(212,175,55,0.16)' }}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
+      onClick={onSelect}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault()
+          onSelect()
+        }
+      }}
+      aria-label={`View image: ${alt}`}
     >
       <Image
         src={src}
@@ -66,7 +87,7 @@ function GalleryItem({ src, alt, index }: { src: string; alt: string; index: num
         animate={{ opacity: hovered ? 1 : 0 }}
         transition={{ duration: 0.3 }}
         style={{
-          background: 'linear-gradient(to top, rgba(11,11,11,0.9) 0%, rgba(11,11,11,0.2) 60%, transparent 100%)',
+          background: 'linear-gradient(to top, rgba(11,11,11,0.92) 0%, rgba(11,11,11,0.25) 60%, transparent 100%)',
         }}
       >
         <div>
@@ -103,6 +124,8 @@ function GalleryItem({ src, alt, index }: { src: string; alt: string; index: num
 }
 
 export default function GallerySection() {
+  const [selected, setSelected] = useState<{ src: string; alt: string } | null>(null)
+
   return (
     <section
       id="gallery"
@@ -118,22 +141,72 @@ export default function GallerySection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <div className="ornament mb-6">A Glimpse</div>
+          <div className="ornament mb-6">The Marquee</div>
           <h2 className="font-playfair text-4xl md:text-5xl text-cream-white mb-4">
-            The Atmosphere Awaits
+            The Wedding Atmosphere Awaits
           </h2>
           <p className="font-cormorant text-xl text-warm-beige/70 italic max-w-xl mx-auto">
-            A taste of the warmth and elegance that will greet you
+            A glimpse of Blessings Marquee &amp; the elegance prepared for our wedding celebration
           </p>
         </motion.div>
 
         {/* Gallery Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {images.map((img, i) => (
-            <GalleryItem key={img.src} {...img} index={i} />
+            <GalleryItem
+              key={img.src}
+              {...img}
+              index={i}
+              onSelect={() => setSelected(img)}
+            />
           ))}
         </div>
       </div>
+
+      {/* Lightbox preview */}
+      <AnimatePresence>
+        {selected && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setSelected(null)}
+            className="fixed inset-0 z-[220] bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Marquee photo preview"
+          >
+            <motion.div
+              initial={{ scale: 0.94, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.94, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative max-w-4xl w-full"
+            >
+              <button
+                type="button"
+                onClick={() => setSelected(null)}
+                aria-label="Close photo preview"
+                className="absolute -top-3 -right-3 z-10 w-10 h-10 rounded-full bg-[#141210] border border-gold/50 text-gold flex items-center justify-center hover:bg-gold hover:text-black transition-colors cursor-pointer"
+              >
+                <X size={18} />
+              </button>
+              <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-gold/35 bg-[#0B0B0B]">
+                <Image
+                  src={selected.src}
+                  alt={selected.alt}
+                  fill
+                  className="object-contain"
+                  sizes="95vw"
+                />
+              </div>
+              <p className="font-cormorant italic text-center text-warm-beige/85 text-lg mt-4">
+                {selected.alt}
+              </p>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   )
 }

@@ -66,9 +66,9 @@ export default function ClosingSection() {
           className="absolute w-1 h-1 rounded-full"
           style={{
             background: '#D4AF37',
-            left: `${Math.random() * 100}%`,
-            top: `${Math.random() * 100}%`,
-            opacity: Math.random() * 0.4 + 0.1,
+            left: `${(i * 37 + 11) % 100}%`,
+            top: `${(i * 53 + 7) % 100}%`,
+            opacity: 0.15 + ((i % 5) * 0.06),
           }}
           animate={{
             y: [-20, 20, -20],
@@ -76,9 +76,9 @@ export default function ClosingSection() {
             opacity: [0.1, 0.4, 0.1],
           }}
           transition={{
-            duration: 4 + Math.random() * 4,
+            duration: 4 + (i % 4),
             repeat: Infinity,
-            delay: Math.random() * 3,
+            delay: (i % 6) * 0.5,
             ease: 'easeInOut',
           }}
         />
@@ -92,7 +92,7 @@ export default function ClosingSection() {
           viewport={{ once: true }}
           transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
         >
-          <div className="ornament mb-8">Until We Meet</div>
+          <div className="ornament mb-8">With Prayers &amp; Blessings</div>
 
           <h2 className="font-playfair text-6xl md:text-8xl text-gold-gradient mb-8 leading-none">
             Thank You
@@ -110,7 +110,7 @@ export default function ClosingSection() {
             transition={{ duration: 1, delay: 0.3 }}
             className="font-cormorant text-2xl md:text-3xl text-warm-beige/90 italic leading-relaxed mb-6 max-w-xl mx-auto"
           >
-            We look forward to celebrating this special day with you.
+            We look forward to celebrating the wedding of Muhammad Mustafa &amp; Salma Ihsan with you.
           </motion.p>
 
           <motion.p
@@ -118,9 +118,9 @@ export default function ClosingSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1, delay: 0.5 }}
-            className="font-cormorant text-xl text-warm-beige/60 italic"
+            className="font-cormorant text-xl text-warm-beige/65 italic"
           >
-            Your presence will make our gathering even more memorable.
+            Your presence and duas will make these blessed days unforgettable.
           </motion.p>
 
           {/* Signature */}
@@ -136,10 +136,13 @@ export default function ClosingSection() {
               style={{ background: 'linear-gradient(90deg, transparent, #D4AF37, transparent)' }}
             />
             <p className="font-playfair text-2xl text-gold-gradient tracking-wider">
-              Abida & Naveeda
+              Muhammad Mustafa &amp; Family
             </p>
-            <p className="font-cormorant text-sm italic text-warm-beige/50 tracking-[0.2em]">
-              With love and warmth
+            <p className="font-cormorant text-base italic text-warm-beige/65 tracking-wider">
+              Shad Amir &nbsp;·&nbsp; Rifat Nawaz &nbsp;·&nbsp; Late M. Anwar
+            </p>
+            <p className="font-poppins text-[11px] text-warm-beige/50 tracking-[0.18em] uppercase">
+              Malik Hanif Ullah (0331-9799606) &nbsp;·&nbsp; Malik Kalim Ullah (0332-9393973)
             </p>
           </motion.div>
 

@@ -66,9 +66,9 @@ export default function Preloader({ onComplete }: PreloaderProps) {
         >
           <span
             className="font-playfair"
-            style={{ fontSize: 22, letterSpacing: '0.05em', color: '#D4AF37' }}
+            style={{ fontSize: 20, letterSpacing: '0.06em', color: '#D4AF37' }}
           >
-            HI
+            M&amp;S
           </span>
         </motion.div>
 
@@ -80,7 +80,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
           className="font-playfair text-cream-white"
           style={{ fontSize: 18, letterSpacing: '0.25em', textTransform: 'uppercase' }}
         >
-          Loading Invitation...
+          Wedding Invitation...
         </motion.h1>
 
         {/* Progress bar */}

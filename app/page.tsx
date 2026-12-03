@@ -13,6 +13,7 @@ import CourtyardHero from '@/components/scenes/CourtyardHero'
 
 // ── Scroll sections ────────────────────────────────────────────────
 import CountdownSection from '@/components/sections/Countdown'
+import InvitationCardSection from '@/components/sections/InvitationCardSection'
 import VenueSection from '@/components/sections/VenueSection'
 import GallerySection from '@/components/sections/GallerySection'
 import RSVPSection from '@/components/sections/RSVPSection'
@@ -172,6 +173,7 @@ export default function Home() {
             {/* Scroll sections */}
             <main id="main-content">
               <CountdownSection />
+              <InvitationCardSection />
               <VenueSection />
               <GallerySection />
               <RSVPSection />

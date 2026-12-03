@@ -92,12 +92,12 @@ export default function EnvelopeScene({ onLetterReady }: EnvelopeSceneProps) {
               >
                 {/* Initials */}
                 <span
-                  className="font-playfair text-gold text-lg md:text-xl font-bold tracking-wider"
+                  className="font-playfair text-gold text-base md:text-lg font-bold tracking-wider"
                   style={{
                     textShadow: '1px 1px 2px rgba(0,0,0,0.5)',
                   }}
                 >
-                  A&N
+                  M&amp;S
                 </span>
               </div>
             </motion.div>

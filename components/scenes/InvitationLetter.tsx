@@ -114,21 +114,21 @@ export default function InvitationLetter({ visible, onOpenInvitation }: Invitati
               ))}
 
               {/* Content */}
-              <div className="relative z-10 text-center flex flex-col items-center gap-5">
+              <div className="relative z-10 text-center flex flex-col items-center gap-4">
                 {/* Top flourish */}
                 <motion.div custom={0} variants={textVariants} initial="hidden" animate="visible">
                   <div className="ornament text-xs" style={{ color: '#A77B4A' }}>
-                    ✦ You Are Invited ✦
+                    ✦ Bismillah-ir-Rahman-ir-Rahim ✦
                   </div>
                 </motion.div>
 
                 {/* Welcome */}
                 <motion.div custom={1} variants={textVariants} initial="hidden" animate="visible">
                   <h1
-                    className="font-playfair text-4xl md:text-5xl tracking-wide"
+                    className="font-playfair text-3xl md:text-4xl tracking-wide"
                     style={{ color: '#1A1200', lineHeight: 1.15 }}
                   >
-                    Welcome
+                    Wedding Invitation
                   </h1>
                 </motion.div>
 
@@ -143,15 +143,15 @@ export default function InvitationLetter({ visible, onOpenInvitation }: Invitati
                   className="font-cormorant text-lg italic tracking-wider"
                   style={{ color: '#5A4A20' }}
                 >
-                  You Are Cordially Invited
+                  With the Blessings of Allah Almighty
                 </motion.p>
 
-                {/* Event name */}
+                {/* Event name / Couple */}
                 <motion.h2 custom={4} variants={textVariants} initial="hidden" animate="visible"
-                  className="font-playfair text-2xl md:text-3xl tracking-wider font-semibold"
+                  className="font-playfair text-2xl md:text-3xl tracking-wide font-semibold"
                   style={{ color: '#2A1E00' }}
                 >
-                  Family Dinner Gathering
+                  Muhammad Mustafa &amp; Salma Ihsan
                 </motion.h2>
 
                 {/* Divider */}
@@ -165,9 +165,8 @@ export default function InvitationLetter({ visible, onOpenInvitation }: Invitati
                   className="font-cormorant text-base leading-relaxed tracking-wide max-w-sm"
                   style={{ color: '#3A2E14', fontSize: '1.05rem' }}
                 >
-                  Join us for a night of togetherness, delicious food,
-                  warm conversations, and beautiful memories shared with our
-                  loved ones.
+                  We cordially invite you and your family to join us and share
+                  the joy of this blessed wedding celebration.
                 </motion.p>
 
                 {/* Details mini */}
@@ -175,16 +174,16 @@ export default function InvitationLetter({ visible, onOpenInvitation }: Invitati
                   className="w-full grid grid-cols-2 gap-3 mt-1"
                 >
                   {[
-                    { label: 'Date', value: '18 July 2026' },
-                    { label: 'Time', value: '7:00 PM' },
-                    { label: 'Venue', value: 'Qasr Al Hamra' },
-                    { label: 'Hosted By', value: 'Abida & Naveeda' },
+                    { label: 'Barat', value: '12 Dec 2026 · 12:00 PM' },
+                    { label: 'Walima', value: '13 Dec 2026' },
+                    { label: 'Avenue', value: 'Malik Guesthouse Urbashi, Karak' },
+                    { label: 'Family & Hosts', value: 'Shad Amir · Rifat Nawaz · Late M. Anwar' },
                   ].map(({ label, value }) => (
                     <div key={label} className="text-center py-2 px-3 rounded-sm"
                       style={{ background: 'rgba(212,175,55,0.08)', border: '0.5px solid rgba(212,175,55,0.2)' }}
                     >
                       <p className="font-poppins text-[9px] tracking-[0.2em] uppercase" style={{ color: '#A77B4A' }}>{label}</p>
-                      <p className="font-cormorant text-sm font-semibold mt-0.5" style={{ color: '#2A1E00' }}>{value}</p>
+                      <p className="font-cormorant text-sm font-semibold mt-0.5 leading-snug" style={{ color: '#2A1E00' }}>{value}</p>
                     </div>
                   ))}
                 </motion.div>

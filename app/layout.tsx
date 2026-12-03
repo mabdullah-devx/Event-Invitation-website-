@@ -31,14 +31,22 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Family Dinner Gathering — Abida & Naveeda",
+  title: "Wedding Invitation — Muhammad Mustafa & Salma Ihsan",
   description:
-    "You are cordially invited to a beautiful Family Dinner Gathering. Join us for a night of togetherness, delicious food, and warm memories shared with loved ones.",
-  keywords: ["family gathering", "dinner", "invitation", "Qasr Al Hamra"],
+    "With the blessings of Allah Almighty, you are cordially invited to the wedding celebrations of Muhammad Mustafa & Salma Ihsan. Barat on 12 December 2026 & Walima on 13 December 2026.",
+  keywords: [
+    "wedding invitation",
+    "Muhammad Mustafa",
+    "Salma Ihsan",
+    "Barat",
+    "Walima",
+    "Malik Guesthouse Urbashi",
+    "Blessings Marquee",
+  ],
   openGraph: {
-    title: "Family Dinner Gathering — Abida & Naveeda",
+    title: "Wedding Invitation — Muhammad Mustafa & Salma Ihsan",
     description:
-      "Join us for a night of togetherness, delicious food, warm conversations, and beautiful memories.",
+      "Join us for the Barat (12 December 2026) and Walima (13 December 2026) wedding celebrations.",
     type: "website",
   },
   robots: {
